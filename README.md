@@ -33,6 +33,15 @@ explain part of this, but I can't prove it from this data.
 cases per 1,000, while the average peak stayed at about 40. I will train my
 models on data from 2014 onwards because the seasonal pattern changed, and older data could make the models expect too many cases in quiet months.
 
+**Simple guesses are hard to beat.** Average miss in cases per 1,000 people,
+tested on 2021-2023 (lower is better):
+
+| Months ahead | Latest known | Same month last year | Regression |
+|---|---|---|---|
+| 1 | **7.4** | 13.3 | 7.6 |
+| 2 | 10.7 | 13.3 | **10.0** |
+| 3 | 13.5 | 13.3 | **11.4** |
+
 ## Limitations
 - District 10 is not in the dataset.
 - Reported cases are not the same as true infections.

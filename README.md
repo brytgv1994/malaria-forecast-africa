@@ -20,13 +20,13 @@ and March, but it has fewer days. Cases per day are about the same in all
 three months.
 
 **Why might malaria follow the rains**
-Malawi rains usually from November to April. From the chart, cases rise in December, maybe because mosquitos and parasites need time to develop and peak in January and March. 
+Malawi rains usually fall from November to April. From the chart, cases rise in December, maybe because mosquitos and parasites need time to develop and peak in January and March. 
 **Does temperature also play role?**
 
 ![Malaria by year in Malawi](figures/malawi_national.png)
 
 **The data changed around 2011-2013.** The national rate fell by more than 60%
-between 2005 and 2013, in all 27 districts. Changes in malaria testing may
+between 2010 and 2013, in all 27 districts. Changes in malaria testing may
 explain part of this, but I can't prove it from this data.
 
 **Quiet months are quieter now.** The average yearly low fell from 24.7 to 13.8

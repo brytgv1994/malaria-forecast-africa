@@ -1,6 +1,6 @@
 # Malaria Forecasting in Africa
 
-**What this project does:** This project tries to predict malaria levels in African districs 1 to 3 months ahead, starting with Malawi. Its compares simple statistical models with newer AI models to see which works best, and whether a model built for one country still works in another.
+**What this project does:** This project tries to predict malaria levels in African districts 1 to 3 months ahead, starting with Malawi. It compares simple statistical models with newer AI models to see which works best, and whether a model built for one country still works in another.
 
 **Why I care about it:** Malaria rises and falls with the seasons, but a sudden
 increase can still leave clinics short of tests, medicine and staff. An early
